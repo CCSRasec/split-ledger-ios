@@ -1,0 +1,26 @@
+name: Fechar PRs externos
+
+# Portfólio pessoal: só o dono altera o código. pull_request_target é usado só
+# para comentar e fechar; o código do PR nunca é baixado nem executado.
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    if: github.event.pull_request.user.login != github.repository_owner && github.event.pull_request.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const pull_number = context.payload.pull_request.number;
+            await github.rest.issues.createComment({
+              owner, repo, issue_number: pull_number,
+              body: 'Obrigado pelo interesse! Este repositório é um portfólio pessoal e não aceita contribuições externas. Veja o CONTRIBUTING.md. Fique à vontade para fazer fork.',
+            });
+            await github.rest.pulls.update({ owner, repo, pull_number, state: 'closed' });
