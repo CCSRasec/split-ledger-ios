@@ -1,0 +1,666 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "%@ is already in the group.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ já está no grupo."
+          }
+        }
+      }
+    },
+    "%@ pays %@ to %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ paga %2$@ a %3$@"
+          }
+        }
+      }
+    },
+    "Add at least %lld people.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicione pelo menos %lld pessoas."
+          }
+        }
+      }
+    },
+    "Add expense": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar despesa"
+          }
+        }
+      }
+    },
+    "Add person": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar pessoa"
+          }
+        }
+      }
+    },
+    "Add the first expense": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar a primeira despesa"
+          }
+        }
+      }
+    },
+    "Amount": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor"
+          }
+        }
+      }
+    },
+    "At least two people. Swipe to remove.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pelo menos duas pessoas. Deslize para remover."
+          }
+        }
+      }
+    },
+    "Balances": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saldos"
+          }
+        }
+      }
+    },
+    "By %": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por %"
+          }
+        }
+      }
+    },
+    "By weight": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por peso"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Check the split weights.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confira os pesos da divisão."
+          }
+        }
+      }
+    },
+    "Choose who takes part in the expense.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha quem participa da despesa."
+          }
+        }
+      }
+    },
+    "Couldn't load the group": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível carregar o grupo"
+          }
+        }
+      }
+    },
+    "Couldn't load your groups": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível carregar seus grupos"
+          }
+        }
+      }
+    },
+    "Couldn't save. Try again.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível salvar. Tente de novo."
+          }
+        }
+      }
+    },
+    "Create a group for a trip or a shared house and start adding expenses.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie um grupo para uma viagem ou uma república e comece a lançar despesas."
+          }
+        }
+      }
+    },
+    "Date": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar"
+          }
+        }
+      }
+    },
+    "Delete %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar %@"
+          }
+        }
+      }
+    },
+    "Delete group?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar grupo?"
+          }
+        }
+      }
+    },
+    "Describe the expense.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descreva a despesa."
+          }
+        }
+      }
+    },
+    "Description (e.g. Groceries)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descrição (ex.: Mercado)"
+          }
+        }
+      }
+    },
+    "Enter an amount greater than zero.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe um valor maior que zero."
+          }
+        }
+      }
+    },
+    "Equally": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Igual"
+          }
+        }
+      }
+    },
+    "Every person needs a name.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toda pessoa precisa de um nome."
+          }
+        }
+      }
+    },
+    "Everyone is settled.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo mundo está quite."
+          }
+        }
+      }
+    },
+    "Expense": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Despesa"
+          }
+        }
+      }
+    },
+    "Expenses": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Despesas"
+          }
+        }
+      }
+    },
+    "Give the group a name.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dê um nome ao grupo."
+          }
+        }
+      }
+    },
+    "Group": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupo"
+          }
+        }
+      }
+    },
+    "Group not found": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupo não encontrado"
+          }
+        }
+      }
+    },
+    "Groups": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupos"
+          }
+        }
+      }
+    },
+    "Leftover cents go to the first people in the list, so the total always matches.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os centavos que sobram vão para as primeiras pessoas da lista, para o total sempre bater."
+          }
+        }
+      }
+    },
+    "Name (e.g. Beach trip)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome (ex.: Viagem para a praia)"
+          }
+        }
+      }
+    },
+    "Names can have up to %lld characters.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nomes podem ter até %lld caracteres."
+          }
+        }
+      }
+    },
+    "New expense": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nova despesa"
+          }
+        }
+      }
+    },
+    "New group": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo grupo"
+          }
+        }
+      }
+    },
+    "No groups yet": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum grupo ainda"
+          }
+        }
+      }
+    },
+    "Only people in the group can take part.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só pessoas do grupo podem participar."
+          }
+        }
+      }
+    },
+    "Paid by": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pago por"
+          }
+        }
+      }
+    },
+    "Paid by %@ · %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pago por %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "People": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pessoas"
+          }
+        }
+      }
+    },
+    "Percentages must add up to 100%% (now %lld%%).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os percentuais precisam somar 100%% (agora %lld%%)."
+          }
+        }
+      }
+    },
+    "Person's name": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome da pessoa"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar"
+          }
+        }
+      }
+    },
+    "Search groups or people": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar grupos ou pessoas"
+          }
+        }
+      }
+    },
+    "Settle up": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acertos"
+          }
+        }
+      }
+    },
+    "Share summary": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartilhar resumo"
+          }
+        }
+      }
+    },
+    "Share: %lld%%": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parte: %lld%%"
+          }
+        }
+      }
+    },
+    "Split": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Divisão"
+          }
+        }
+      }
+    },
+    "Storage unavailable: changes will be lost when you close the app.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Armazenamento indisponível: as alterações se perdem ao fechar o app."
+          }
+        }
+      }
+    },
+    "The amount is above the limit.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O valor está acima do limite."
+          }
+        }
+      }
+    },
+    "The description can have up to %lld characters.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A descrição pode ter até %lld caracteres."
+          }
+        }
+      }
+    },
+    "The group and all its expenses will be removed from this device.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O grupo e todas as despesas serão removidos deste aparelho."
+          }
+        }
+      }
+    },
+    "The group name can have up to %lld characters.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O nome do grupo pode ter até %lld caracteres."
+          }
+        }
+      }
+    },
+    "Total spent": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total gasto"
+          }
+        }
+      }
+    },
+    "Total spent: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total gasto: %@"
+          }
+        }
+      }
+    },
+    "Total: %lld%% of 100%%": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total: %lld%% de 100%%"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tentar de novo"
+          }
+        }
+      }
+    },
+    "Use weights for couples or kids, e.g. 2 for a couple and 1 for a single person.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use pesos para casais ou crianças, ex.: 2 para um casal e 1 para quem está sozinho."
+          }
+        }
+      }
+    },
+    "Weight: %lld": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peso: %lld"
+          }
+        }
+      }
+    },
+    "gets back %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "recebe %@"
+          }
+        }
+      }
+    },
+    "owes %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "deve %@"
+          }
+        }
+      }
+    },
+    "settled": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "quite"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,514 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B6D08B5635FEB2B9980786E /* GroupListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45AC013B23CBA271750BF95B /* GroupListView.swift */; };
+		2C6281C9D48C773985A61C45 /* Messages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587BD7E430FCA40DEEF81651 /* Messages.swift */; };
+		35947C6EA3CC47BB885968C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC959FB654ADC26DA5CC718D /* Assets.xcassets */; };
+		51F9C9B1E66D54961A90EF9D /* LedgerKit in Frameworks */ = {isa = PBXBuildFile; productRef = E7FCF809846D36E5164F5414 /* LedgerKit */; };
+		6315BE9C1B53C979B04FB214 /* GroupSummaryText.swift in Sources */ = {isa = PBXBuildFile; fileRef = B793696F813F4DEF3997A03D /* GroupSummaryText.swift */; };
+		753FE07BECD8E9665EECC404 /* LedgerPresentation in Frameworks */ = {isa = PBXBuildFile; productRef = E8E2709656F805607E3294D2 /* LedgerPresentation */; };
+		817C42332720BF08D8FF8ECF /* LedgerPersistence in Frameworks */ = {isa = PBXBuildFile; productRef = 6BED33A15DD357920BB7D970 /* LedgerPersistence */; };
+		87E30E8C0DF01A1F6F906FF4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 00A22838E2D64AFF228E0CE9 /* Foundation.framework */; };
+		8C3D7A600A39D3B64058B5E3 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0006CC9B9F059E08BE3CCC80 /* AppDependencies.swift */; };
+		964BC35745418AA00B3BEFC0 /* ExpenseFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE1414DDAD5125E9412D3AB0 /* ExpenseFormView.swift */; };
+		9B1E9A9763AED623BE7A0E53 /* GroupFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30C1989AD3E10158498D1745 /* GroupFormView.swift */; };
+		B0958EE9DB02C6B4C9E85B24 /* SplitLedgerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2340AE011912E644D62A707 /* SplitLedgerApp.swift */; };
+		BEABA8B5D454B9FDF1B753FD /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 827D906324CCEF430EB79698 /* Localizable.xcstrings */; };
+		C000751185956CCB4911F84D /* GroupDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 427676F6C9F0F82C3854F0AE /* GroupDetailView.swift */; };
+		D31EAB32C6B8E551823825CF /* CurrencyTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FEE546FA6DE63AB6E3E504 /* CurrencyTextField.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0006CC9B9F059E08BE3CCC80 /* AppDependencies.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		00A22838E2D64AFF228E0CE9 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		30C1989AD3E10158498D1745 /* GroupFormView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroupFormView.swift; sourceTree = "<group>"; };
+		427676F6C9F0F82C3854F0AE /* GroupDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroupDetailView.swift; sourceTree = "<group>"; };
+		45AC013B23CBA271750BF95B /* GroupListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroupListView.swift; sourceTree = "<group>"; };
+		587BD7E430FCA40DEEF81651 /* Messages.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Messages.swift; sourceTree = "<group>"; };
+		827D906324CCEF430EB79698 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		AC959FB654ADC26DA5CC718D /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B6FEE546FA6DE63AB6E3E504 /* CurrencyTextField.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CurrencyTextField.swift; sourceTree = "<group>"; };
+		B793696F813F4DEF3997A03D /* GroupSummaryText.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroupSummaryText.swift; sourceTree = "<group>"; };
+		C546AB19AC15367DF0FCB09A /* SplitLedger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SplitLedger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE1414DDAD5125E9412D3AB0 /* ExpenseFormView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExpenseFormView.swift; sourceTree = "<group>"; };
+		E06E6259E47E9166FAA4BD46 /* LedgerKit */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper; name = LedgerKit; path = Packages/LedgerKit; sourceTree = SOURCE_ROOT; };
+		E2340AE011912E644D62A707 /* SplitLedgerApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SplitLedgerApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B5855D9B8500C929D355A19A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87E30E8C0DF01A1F6F906FF4 /* Foundation.framework in Frameworks */,
+				51F9C9B1E66D54961A90EF9D /* LedgerKit in Frameworks */,
+				817C42332720BF08D8FF8ECF /* LedgerPersistence in Frameworks */,
+				753FE07BECD8E9665EECC404 /* LedgerPresentation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08CB50CB2B19DD199F1BD47E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C546AB19AC15367DF0FCB09A /* SplitLedger.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		27CB5F9DBA528123C0596512 /* GroupDetail */ = {
+			isa = PBXGroup;
+			children = (
+				427676F6C9F0F82C3854F0AE /* GroupDetailView.swift */,
+				B793696F813F4DEF3997A03D /* GroupSummaryText.swift */,
+			);
+			name = GroupDetail;
+			path = GroupDetail;
+			sourceTree = "<group>";
+		};
+		351214FB2327690665A75662 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B6FEE546FA6DE63AB6E3E504 /* CurrencyTextField.swift */,
+				587BD7E430FCA40DEEF81651 /* Messages.swift */,
+			);
+			name = Components;
+			path = Components;
+			sourceTree = "<group>";
+		};
+		414DFC4601FA4C09C5744733 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				F466832151E3580F1460152E /* Expenses */,
+				27CB5F9DBA528123C0596512 /* GroupDetail */,
+				B5EA7EE6FB58BB7CB007A349 /* Groups */,
+			);
+			name = Features;
+			path = Features;
+			sourceTree = "<group>";
+		};
+		63B4CDFC6675D986EE03179C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				00A22838E2D64AFF228E0CE9 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		66CF56604536432C6CDF0CB2 = {
+			isa = PBXGroup;
+			children = (
+				08CB50CB2B19DD199F1BD47E /* Products */,
+				AC5AF593E0C845376918BFD7 /* Frameworks */,
+				CE50DE9A6113331A164F69A2 /* SplitLedger */,
+				896B0AE61881BFF8D6FAE726 /* Packages */,
+			);
+			sourceTree = "<group>";
+		};
+		896B0AE61881BFF8D6FAE726 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				E06E6259E47E9166FAA4BD46 /* LedgerKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		8DA7190A04A626EA9538096B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AC959FB654ADC26DA5CC718D /* Assets.xcassets */,
+				827D906324CCEF430EB79698 /* Localizable.xcstrings */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AC5AF593E0C845376918BFD7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				63B4CDFC6675D986EE03179C /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B5EA7EE6FB58BB7CB007A349 /* Groups */ = {
+			isa = PBXGroup;
+			children = (
+				30C1989AD3E10158498D1745 /* GroupFormView.swift */,
+				45AC013B23CBA271750BF95B /* GroupListView.swift */,
+			);
+			name = Groups;
+			path = Groups;
+			sourceTree = "<group>";
+		};
+		CE50DE9A6113331A164F69A2 /* SplitLedger */ = {
+			isa = PBXGroup;
+			children = (
+				E427548B81802759D619F03E /* App */,
+				351214FB2327690665A75662 /* Components */,
+				414DFC4601FA4C09C5744733 /* Features */,
+				8DA7190A04A626EA9538096B /* Resources */,
+			);
+			name = SplitLedger;
+			path = SplitLedger;
+			sourceTree = "<group>";
+		};
+		E427548B81802759D619F03E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0006CC9B9F059E08BE3CCC80 /* AppDependencies.swift */,
+				E2340AE011912E644D62A707 /* SplitLedgerApp.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		F466832151E3580F1460152E /* Expenses */ = {
+			isa = PBXGroup;
+			children = (
+				DE1414DDAD5125E9412D3AB0 /* ExpenseFormView.swift */,
+			);
+			name = Expenses;
+			path = Expenses;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A80EAA22A336B41475F5393E /* SplitLedger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 06DA0A09D19BC78E6776E2F1 /* Build configuration list for PBXNativeTarget "SplitLedger" */;
+			buildPhases = (
+				89C7AE3C253DF1559935815C /* Sources */,
+				B5855D9B8500C929D355A19A /* Frameworks */,
+				F67269B8C4B8964AD9F7811B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SplitLedger;
+			packageProductDependencies = (
+				E7FCF809846D36E5164F5414 /* LedgerKit */,
+				6BED33A15DD357920BB7D970 /* LedgerPersistence */,
+				E8E2709656F805607E3294D2 /* LedgerPresentation */,
+			);
+			productName = SplitLedger;
+			productReference = C546AB19AC15367DF0FCB09A /* SplitLedger.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C91041AC6E79F0F763273FF3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = EE235152B7BCE09291D30BD9 /* Build configuration list for PBXProject "SplitLedger" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"pt-BR",
+				Base,
+			);
+			mainGroup = 66CF56604536432C6CDF0CB2;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				ED952F66E04E5986F0C409F3 /* XCLocalSwiftPackageReference "LedgerKit" */,
+			);
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 08CB50CB2B19DD199F1BD47E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A80EAA22A336B41475F5393E /* SplitLedger */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F67269B8C4B8964AD9F7811B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35947C6EA3CC47BB885968C3 /* Assets.xcassets in Resources */,
+				BEABA8B5D454B9FDF1B753FD /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		89C7AE3C253DF1559935815C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C3D7A600A39D3B64058B5E3 /* AppDependencies.swift in Sources */,
+				B0958EE9DB02C6B4C9E85B24 /* SplitLedgerApp.swift in Sources */,
+				D31EAB32C6B8E551823825CF /* CurrencyTextField.swift in Sources */,
+				2C6281C9D48C773985A61C45 /* Messages.swift in Sources */,
+				964BC35745418AA00B3BEFC0 /* ExpenseFormView.swift in Sources */,
+				C000751185956CCB4911F84D /* GroupDetailView.swift in Sources */,
+				6315BE9C1B53C979B04FB214 /* GroupSummaryText.swift in Sources */,
+				9B1E9A9763AED623BE7A0E53 /* GroupFormView.swift in Sources */,
+				1B6D08B5635FEB2B9980786E /* GroupListView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4E1A235340B226C7899D29B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		5167BD9794C80D8708332D20 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Split Ledger";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ccsrasec.splitledger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		919C635A543E466EBC28AE6D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Split Ledger";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ccsrasec.splitledger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		949A394AC0E990A15EB81513 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		06DA0A09D19BC78E6776E2F1 /* Build configuration list for PBXNativeTarget "SplitLedger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				919C635A543E466EBC28AE6D /* Release */,
+				5167BD9794C80D8708332D20 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EE235152B7BCE09291D30BD9 /* Build configuration list for PBXProject "SplitLedger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				949A394AC0E990A15EB81513 /* Debug */,
+				4E1A235340B226C7899D29B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		ED952F66E04E5986F0C409F3 /* XCLocalSwiftPackageReference "LedgerKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LedgerKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6BED33A15DD357920BB7D970 /* LedgerPersistence */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED952F66E04E5986F0C409F3 /* XCLocalSwiftPackageReference "LedgerKit" */;
+			productName = LedgerPersistence;
+		};
+		E7FCF809846D36E5164F5414 /* LedgerKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED952F66E04E5986F0C409F3 /* XCLocalSwiftPackageReference "LedgerKit" */;
+			productName = LedgerKit;
+		};
+		E8E2709656F805607E3294D2 /* LedgerPresentation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED952F66E04E5986F0C409F3 /* XCLocalSwiftPackageReference "LedgerKit" */;
+			productName = LedgerPresentation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C91041AC6E79F0F763273FF3 /* Project object */;
+}
