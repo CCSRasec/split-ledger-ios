@@ -1,0 +1,40 @@
+default_platform(:ios)
+
+PROJECT = "SplitLedger.xcodeproj"
+SCHEME = "SplitLedger"
+
+platform :ios do
+  desc "Mesma pipeline do scripts/ci.sh: lint, testes do package (normal e TSan) e build do app"
+  lane :test do
+    sh("cd .. && scripts/ci.sh")
+  end
+
+  desc "Build assinado e envio para o TestFlight. Credenciais só por variável de ambiente (ver .env.example)"
+  lane :beta do
+    ensure_env_vars(env_vars: %w[ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_PATH DEVELOPMENT_TEAM])
+
+    app_store_connect_api_key(
+      key_id: ENV.fetch("ASC_KEY_ID"),
+      issuer_id: ENV.fetch("ASC_ISSUER_ID"),
+      key_filepath: ENV.fetch("ASC_KEY_PATH")
+    )
+
+    sh("cd .. && scripts/ci.sh --skip-build")
+
+    increment_build_number(
+      xcodeproj: PROJECT,
+      build_number: latest_testflight_build_number + 1
+    )
+
+    build_app(
+      project: PROJECT,
+      scheme: SCHEME,
+      configuration: "Release",
+      export_method: "app-store",
+      xcargs: "DEVELOPMENT_TEAM=#{ENV.fetch('DEVELOPMENT_TEAM')} -allowProvisioningUpdates",
+      output_directory: "build/release"
+    )
+
+    upload_to_testflight(skip_waiting_for_build_processing: true)
+  end
+end
